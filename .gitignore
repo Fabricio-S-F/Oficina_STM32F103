@@ -1,0 +1,8 @@
+.metadata/*
+Botao_Led/Debug/*
+Hello_word/Debug/*
+Sensor_ADC/Debug/*
+Servomotor/Debug/*
+Motor_DC/Debug/*
+*.o
+*.d
